@@ -1,0 +1,44 @@
+# ======================
+# Python
+# ======================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.py[oc]
+
+# Build artifacts
+build/
+dist/
+wheels/
+*.egg-info/
+
+# ======================
+# Virtual environments
+# ======================
+.venv/
+env/
+venv/
+
+# ======================
+# Environment variables
+# ======================
+.env
+
+# ======================
+# Databases
+# ======================
+*.db
+test.db
+
+# ======================
+# IDEs
+# ======================
+.idea/
+.vscode/
+
+# ======================
+# OS
+# ======================
+.DS_Store
+Thumbs.db
