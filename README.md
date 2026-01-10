@@ -21,7 +21,21 @@ Includes a lightweight Streamlit frontend to demonstrate complete end-to-end fun
 - 🎯 End-to-end system demo via Streamlit frontend
 
 ---
-🧠 System Architecture 
+
+## Home page
+
+<img width="1668" height="612" alt="image" src="https://github.com/user-attachments/assets/2592f56f-226e-44dc-880d-cfc8473d0b58" />
+
+---
+
+## Authentication and Authorization
+
+<img width="1833" height="680" alt="image" src="https://github.com/user-attachments/assets/8629a01f-8a15-407e-98f8-30329c4c8dfa" />
+
+
+---
+
+## 🧠 System Architecture 
 
 Client (Streamlit UI)
 |
@@ -77,5 +91,15 @@ Database + ImageKit CDN
 - PostgreSQL / SQLite (configurable)
 
 ---
+
+## ▶️ Run Locally
+
+### Run Backend
+uv run .\main.py
+
+### Run Frontend
+streamlit run frontend/app.py
+
+
 
 
