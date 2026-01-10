@@ -37,6 +37,7 @@ Includes a lightweight Streamlit frontend to demonstrate complete end-to-end fun
 
 ## 🧠 System Architecture 
 
+```
 Client (Streamlit UI)
 |
 v
@@ -48,6 +49,7 @@ FastAPI Backend (Async)
 |
 v
 Database + ImageKit CDN
+```
 
 ## 🔐 Authentication Flow
 
@@ -99,6 +101,7 @@ uv run .\main.py
 
 ### Run Frontend
 streamlit run frontend/app.py
+
 
 
 
